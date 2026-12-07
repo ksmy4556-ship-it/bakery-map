@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DESSERT MAP | 전국 빵지순례 지도</title>
+    <meta name="description" content="대한민국 곳곳의 특별한 빵집과 인기 디저트를 찾아보는 달콤한 여행 지도">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Nanum+Myeongjo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="top">
+        <div class="logo">
+            <a href="#top" aria-label="Dessert Map 처음으로">DESSERT MAP</a>
+            <p>Sweet Journey Across Korea</p>
+        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">
+            <span></span><span></span><span></span>
+            <span class="sr-only">메뉴 열기</span>
+        </button>
+        <nav class="navigation" id="navigation" aria-label="주요 메뉴">
+            <a href="#home">HOME</a>
+            <a href="#region">REGION</a>
+            <a href="#bakery">BAKERY</a>
+            <a href="#dessert">DESSERT</a>
+            <a href="#about">ABOUT</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-inner">
+                <div class="hero-text hero-copy">
+                    <p class="small-title">A SWEET JOURNEY</p>
+                    <h1>달콤한 디저트를 찾아<br>떠나는 여행</h1>
+                    <p class="hero-description">전국 곳곳에 숨겨진 특별한 빵집과 디저트 카페를 만나보세요.<br>당신만의 달콤한 여행지를 발견할 수 있습니다.</p>
+                    <a class="main-button" href="#region">EXPLORE NOW <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="hero-image hero-image-wrap">
+                    <img class="hero-image" src="IMG_8548.PNG" alt="크루아상, 딸기 케이크와 다양한 디저트가 있는 Dessert Map 대표 이미지">
+                </div>
+            </div>
+        </section>
+
+        <section class="region-section section" id="region">
+            <div class="section-heading">
+                <p class="eyebrow">FIND YOUR DESTINATION</p>
+                <h2>전국 디저트 지도</h2>
+                <p>어느 지역으로 달콤한 여행을 떠나볼까요?</p>
+            </div>
+            <div class="region-container">
+                <div class="map-image" aria-label="대한민국 주요 지역 지도">
+                    <img src="https://placehold.co/800x420/E9D8C7/80533D?text=KOREA+DESSERT+MAP" alt="대한민국 디저트 지도">
+                </div>
+                <div class="region-buttons" aria-label="지역 선택">
+                    <button class="region-button active" type="button" data-region="all">전체</button>
+                    <button class="region-button" type="button" data-region="seoul">서울</button>
+                    <button class="region-button" type="button" data-region="gyeonggi">경기</button>
+                    <button class="region-button" type="button" data-region="gangwon">강원</button>
+                    <button class="region-button" type="button" data-region="daejeon">대전</button>
+                    <button class="region-button" type="button" data-region="jeolla">전라</button>
+                    <button class="region-button" type="button" data-region="gyeongsang">경상</button>
+                    <button class="region-button" type="button" data-region="jeju">제주</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="bakery-section section" id="bakery">
+            <div class="section-heading">
+                <p class="eyebrow">REGIONAL BAKERIES</p>
+                <h2>지역별 유명 빵집</h2>
+                <p>지역마다 특별한 맛과 이야기를 가진 빵집을 소개합니다.</p>
+            </div>
+            <div class="search-container">
+                <div class="form-group">
+                    <label for="bakery-name">빵집 이름</label>
+                    <input
+                        type="text"
+                        id="bakery-name"
+                        placeholder="예: 성심당"
+                    >
+                    <p class="form-help">
+                        찾고 싶은 빵집 이름을 입력해 주세요.
+                    </p>
+                </div>
+                <button class="main-button" type="button" id="search-button">
+                    검색하기 🔍
+                </button>
+            </div>
+            <p class="search-result" id="search-result" role="status" aria-live="polite"></p>
+            <div class="bakery-grid">
+                <article class="bakery-card" data-region="seoul">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=85" alt="서울 빵집 사진">
+                    <div class="card-content">
+                        <span class="region-label">SEOUL · 서울</span>
+                        <h3>런던 베이글 뮤지엄</h3>
+                        <p>바삭한 겉면과 쫄깃한 속을 가진 베이글로 유명한 감각적인 베이커리입니다.</p>
+                        <p class="menu">대표 메뉴: 어니언 베이글</p>
+                        <p class="price">가격대: 5,000원 ~ 15,000원</p>
+                        <a href="#store-info" class="detail-button">매장 정보 보기</a>
+                    </div>
+                </article>
+
+                <article class="bakery-card" data-region="daejeon">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=85" alt="대전 빵집 사진">
+                    <div class="card-content">
+                        <span class="region-label">DAEJEON · 대전</span>
+                        <h3>성심당</h3>
+                        <p>대전의 명물로 사랑받는 대형 베이커리로 다양한 빵과 케이크를 만날 수 있습니다.</p>
+                        <p class="menu">대표 메뉴: 튀김소보로</p>
+                        <p class="price">가격대: 2,000원 ~ 20,000원</p>
+                        <a href="#store-info" class="detail-button">매장 정보 보기</a>
+                    </div>
+                </article>
+
+                <article class="bakery-card" data-region="gyeongsang">
+                    <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=700&q=85" alt="경상도 빵집 사진">
+                    <div class="card-content">
+                        <span class="region-label">GYEONGSANG · 경상</span>
+                        <h3>옵스 부산점</h3>
+                        <p>부드러운 식감과 신선한 재료를 살린 수제 베이커리로 지역 주민에게 사랑받습니다.</p>
+                        <p class="menu">대표 메뉴: 생크림 식빵</p>
+                        <p class="price">가격대: 4,000원 ~ 18,000원</p>
+                        <a href="#store-info" class="detail-button">매장 정보 보기</a>
+                    </div>
+                </article>
+
+                <article class="bakery-card" data-region="jeju">
+                    <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=85" alt="제주 빵집 사진">
+                    <div class="card-content">
+                        <span class="region-label">JEJU · 제주</span>
+                        <h3>델문도 제주점</h3>
+                        <p>제주의 바다를 닮은 힐링 장소에서 베이커리와 브런치를 즐길 수 있습니다.</p>
+                        <p class="menu">대표 메뉴: 델문도 스콘</p>
+                        <p class="price">가격대: 5,000원 ~ 16,000원</p>
+                        <a href="#store-info" class="detail-button">매장 정보 보기</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="store-section section" id="store-info">
+            <div class="section-heading">
+                <p class="eyebrow">STORE INFORMATION</p>
+                <h2>방문 전 확인하세요!</h2>
+                <p>매장 방문에 필요한 정보를 확인할 수 있습니다.</p>
+            </div>
+            <div class="store-box">
+                <div class="store-photo">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=85" alt="성심당 매장 사진">
+                </div>
+                <div class="store-details">
+                    <h3>성심당 본점</h3>
+                    <p>📍 주소: 대전광역시 중구 대종로 480</p>
+                    <p>🕒 운영 시간: 매일 08:00 - 22:00</p>
+                    <p>📅 휴무일: 연중무휴</p>
+                    <p>🥐 대표 메뉴: 튀김소보로</p>
+                    <a class="detail-button" href="https://map.naver.com/" target="_blank" rel="noopener noreferrer">지도에서 위치 확인하기</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="dessert-section section" id="dessert">
+            <div class="section-heading">
+                <p class="eyebrow">TRENDING DESSERT</p>
+                <h2>요즘 인기 있는 디저트</h2>
+                <p>최근 많은 사랑을 받고 있는 달콤한 디저트를 만나보세요.</p>
+            </div>
+            <div class="dessert-grid">
+                <article class="dessert-card">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85" alt="까눌레">
+                    <div class="card-content">
+                        <h3>까눌레</h3>
+                        <p>겉은 바삭하고 속은 촉촉한 식감이 매력적입니다. 커피와 특히 잘 어울립니다.</p>
+                    </div>
+                </article>
+                <article class="dessert-card">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=85" alt="크루아상">
+                    <div class="card-content">
+                        <h3>크루아상</h3>
+                        <p>버터 향이 풍부한 정통 프렌치 페이스트리로 아침 메뉴로 추천합니다.</p>
+                    </div>
+                </article>
+                <article class="dessert-card">
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=700&q=85" alt="딸기 케이크">
+                    <div class="card-content">
+                        <h3>딸기 케이크</h3>
+                        <p>상큼한 제철 딸기와 부드러운 크림의 조화로 계절을 느낄 수 있습니다.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="about">
+        <h2>DESSERT MAP</h2>
+        <p>Find Your Sweet Destination!</p>
+        <p>전국의 달콤한 디저트 여행을 함께하세요.</p>
+        <p class="copyright">© 2026 DESSERT MAP. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

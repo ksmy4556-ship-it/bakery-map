@@ -1,0 +1,771 @@
+/* =========================================
+   DESSERT MAP
+   전국 디저트 지도 홈페이지 CSS
+   ========================================= */
+
+:root {
+    --cream: #F8F2E8;
+    --beige: #E9D8C7;
+    --brown: #80533D;
+    --pink: #EBC5C7;
+    --dark: #49372F;
+    --white: #FFFFFF;
+    --primary: #A84F38;
+    --text: #49372F;
+    --text-light: #79665B;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--dark);
+    font-family: 'Gowun Dodum', sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.header {
+    width: 100%;
+    padding: 22px 8%;
+    background-color: var(--cream);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid var(--beige);
+}
+
+.logo a {
+    font-family: 'Nanum Myeongjo', serif;
+    font-size: 27px;
+    font-weight: bold;
+    color: var(--brown);
+    letter-spacing: 1px;
+}
+
+.logo p {
+    font-size: 11px;
+    color: #A17B65;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navigation a {
+    color: var(--brown);
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navigation a:hover {
+    color: #C98288;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.hero {
+    min-height: 550px;
+    padding: 80px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-inner {
+    display: contents;
+}
+
+.small-title,
+.eyebrow {
+    color: #B17D72;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero-text h1,
+.hero h1 {
+    font-family: 'Nanum Myeongjo', serif;
+    font-size: 43px;
+    line-height: 1.5;
+    color: var(--brown);
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    font-size: 15px;
+    color: #79665B;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: var(--brown);
+    color: var(--white);
+    padding: 13px 28px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background-color: #A66E68;
+    transform: translateY(-3px);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 45% 45% 15px 15px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-family: 'Nanum Myeongjo', serif;
+    font-size: 32px;
+    color: var(--brown);
+    margin-bottom: 10px;
+}
+
+.section-heading > p:last-child {
+    font-size: 14px;
+    color: #8B7568;
+}
+
+.region-section {
+    padding: 85px 10%;
+    background-color: #F0E4D6;
+}
+
+.region-container {
+    max-width: 950px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.map-image img {
+    width: 100%;
+    max-height: 430px;
+    object-fit: contain;
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+
+.region-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.region-button {
+    border: 1px solid var(--brown);
+    background-color: var(--cream);
+    color: var(--brown);
+    padding: 10px 23px;
+    border-radius: 25px;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.region-button:hover {
+    background-color: var(--pink);
+}
+
+.region-button.active {
+    background-color: var(--brown);
+    color: var(--white);
+}
+
+.bakery-section {
+    padding: 90px 10%;
+}
+
+.bakery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.bakery-card {
+    background-color: var(--white);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(90, 60, 40, 0.08);
+    transition: 0.3s;
+}
+
+.bakery-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(90, 60, 40, 0.15);
+}
+
+.bakery-card > img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 23px;
+}
+
+.region-label {
+    display: inline-block;
+    color: #B17D72;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.bakery-card h3,
+.dessert-card h3 {
+    font-family: 'Nanum Myeongjo', serif;
+    color: var(--brown);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.bakery-card p {
+    font-size: 13px;
+    color: #79665B;
+    margin-bottom: 5px;
+}
+
+.bakery-card .price {
+    color: #B17D72;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.detail-button {
+    display: inline-block;
+    background-color: var(--pink);
+    color: var(--brown);
+    padding: 9px 18px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.detail-button:hover {
+    background-color: var(--brown);
+    color: var(--white);
+}
+
+.store-section {
+    padding: 90px 10%;
+    background-color: #F0E4D6;
+}
+
+.store-box {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.store-photo img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.store-details h3 {
+    font-family: 'Nanum Myeongjo', serif;
+    color: var(--brown);
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.store-details p {
+    font-size: 14px;
+    color: #79665B;
+    margin-bottom: 13px;
+}
+
+.store-details .detail-button {
+    margin-top: 15px;
+}
+
+.dessert-section {
+    padding: 90px 10%;
+}
+
+.dessert-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.dessert-card {
+    background-color: var(--white);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(90, 60, 40, 0.08);
+    transition: 0.3s;
+}
+
+.dessert-card:hover {
+    transform: translateY(-6px);
+}
+
+.dessert-card > img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.dessert-card p {
+    color: #79665B;
+    font-size: 13px;
+}
+
+.footer {
+    background-color: var(--brown);
+    color: var(--white);
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.footer h2 {
+    font-family: 'Nanum Myeongjo', serif;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 13px;
+    color: #F3DFD2;
+    margin-bottom: 8px;
+}
+
+.footer .copyright {
+    font-size: 11px;
+    margin-top: 25px;
+    color: #D9C1B4;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media (max-width: 900px) {
+    .header {
+        padding: 18px 5%;
+    }
+
+    .navigation {
+        gap: 15px;
+    }
+
+    .bakery-grid,
+    .dessert-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        padding: 60px 6%;
+        gap: 25px;
+    }
+
+    .hero-text h1,
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .navigation a {
+        font-size: 12px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 45px 7%;
+        text-align: center;
+    }
+
+    .hero-text h1,
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-image img {
+        height: 260px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .bakery-grid,
+    .dessert-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .region-section,
+    .bakery-section,
+    .store-section,
+    .dessert-section {
+        padding: 60px 7%;
+    }
+
+    .region-button {
+        padding: 8px 15px;
+        font-size: 12px;
+    }
+
+    .store-box {
+        grid-template-columns: 1fr;
+        padding: 18px;
+        gap: 20px;
+    }
+
+    .store-photo img {
+        height: 240px;
+    }
+}
+
+/* ==================================
+   INTERACTIVE EFFECTS
+   버튼 및 입력 필드 애니메이션
+================================== */
+
+button,
+a,
+input,
+textarea,
+select {
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+.main-button {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    box-shadow:
+        0 5px 0 #783626,
+        0 8px 18px rgba(168, 79, 56, 0.25);
+}
+
+.main-button:hover {
+    transform: translateY(-5px);
+    box-shadow:
+        0 7px 0 #783626,
+        0 14px 28px rgba(168, 79, 56, 0.4),
+        0 0 18px rgba(217, 108, 117, 0.25);
+}
+
+.main-button:active {
+    transform: translateY(2px);
+    box-shadow:
+        0 2px 0 #783626,
+        0 4px 8px rgba(168, 79, 56, 0.2);
+}
+
+.main-button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255,255,255,0.5),
+        transparent
+    );
+    transform: skewX(-25deg);
+    transition: left 0.6s ease;
+    z-index: -1;
+}
+
+.main-button:hover::before {
+    left: 140%;
+}
+
+.region-button {
+    position: relative;
+    border: 1px solid #EADDD1;
+    box-shadow: 0 3px 7px rgba(80,50,30,0.07);
+    overflow: hidden;
+}
+
+.region-button:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary);
+    box-shadow:
+        0 6px 0 rgba(168,79,56,0.15),
+        0 10px 20px rgba(168,79,56,0.2),
+        0 0 12px rgba(217,108,117,0.2);
+}
+
+.region-button.active {
+    box-shadow:
+        0 4px 0 #783626,
+        0 8px 18px rgba(168,79,56,0.3);
+}
+
+.region-button:active {
+    transform: translateY(1px);
+    box-shadow: 0 2px 5px rgba(80,50,30,0.15);
+}
+
+.detail-button {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid transparent;
+    box-shadow: 0 3px 8px rgba(168,79,56,0.1);
+}
+
+.detail-button:hover {
+    transform: translateY(-4px) scale(1.03);
+    border-color: var(--primary);
+    box-shadow:
+        0 7px 16px rgba(168,79,56,0.25),
+        0 0 14px rgba(217,108,117,0.3);
+}
+
+.detail-button:active {
+    transform: scale(0.97);
+}
+
+.bakery-card,
+.dessert-card {
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.bakery-card:hover,
+.dessert-card:hover {
+    transform: translateY(-9px);
+    box-shadow:
+        0 12px 25px rgba(80,50,30,0.12),
+        0 0 16px rgba(217,108,117,0.12);
+}
+
+.bakery-card img,
+.dessert-card img {
+    transition: transform 0.5s ease;
+}
+
+.bakery-card:hover img,
+.dessert-card:hover img {
+    transform: scale(1.04);
+}
+
+input,
+textarea,
+select {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 13px 16px;
+    background: #FFFCF8;
+    border: 1.5px solid #E5D5C8;
+    border-radius: 10px;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    box-shadow: 0 2px 5px rgba(80,50,30,0.04);
+}
+
+input:hover,
+textarea:hover,
+select:hover {
+    border-color: #D9A18C;
+    box-shadow: 0 3px 10px rgba(168,79,56,0.1);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--primary);
+    background: #FFFFFF;
+    box-shadow:
+        0 0 0 3px rgba(168,79,56,0.13),
+        0 5px 16px rgba(168,79,56,0.16),
+        0 0 12px rgba(217,108,117,0.15);
+    transform: translateY(-2px);
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #B6A59A;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary);
+    cursor: pointer;
+    box-shadow: none;
+}
+
+input[type="checkbox"]:focus,
+input[type="radio"]:focus {
+    box-shadow: 0 0 0 4px rgba(168,79,56,0.15);
+}
+
+.main-button:focus-visible,
+.detail-button:focus-visible,
+.region-button:focus-visible {
+    outline: 3px solid #E9B44C;
+    outline-offset: 4px;
+}
+
+.navigation a {
+    position: relative;
+    padding-bottom: 6px;
+}
+
+.navigation a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary);
+    transition: 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.navigation a:hover::after {
+    width: 100%;
+}
+
+.form-group {
+    width: 100%;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-help {
+    margin-top: 7px;
+    color: var(--text-light);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.search-container {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    max-width: 700px;
+    margin: 0 auto 12px;
+}
+
+.search-container .form-group {
+    flex: 1;
+    min-width: 0;
+    margin-bottom: 0;
+}
+
+.search-container input {
+    min-width: 0;
+    width: 100%;
+}
+
+.search-container .main-button {
+    flex-shrink: 0;
+}
+
+.search-result {
+    min-height: 24px;
+    margin: 0 auto 22px;
+    color: var(--text-light);
+    font-size: 13px;
+    text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
